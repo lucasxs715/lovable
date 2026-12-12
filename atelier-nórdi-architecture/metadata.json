@@ -1,0 +1,6 @@
+{
+  "name": "ATELIER NÓRDI",
+  "description": "Arquitetura Além das Expectativas — Estúdio contemporâneo de arquitetura, interiores e construção residencial de alto padrão (Portfólio Demonstrativo).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
